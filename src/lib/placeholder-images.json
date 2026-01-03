@@ -1,0 +1,28 @@
+{
+  "placeholderImages": [
+    {
+      "id": "tomatoes",
+      "description": "A pile of fresh, red tomatoes.",
+      "imageUrl": "https://images.unsplash.com/photo-1562447575-88db38dcc649?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8dG9tYXRvZXN8ZW58MHx8fHwxNzY3MzI5MzMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tomatoes"
+    },
+    {
+      "id": "potatoes",
+      "description": "A collection of earthy potatoes.",
+      "imageUrl": "https://images.unsplash.com/photo-1635774855536-9728f2610245?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwb3RhdG9lc3xlbnwwfHx8fDE3NjczNjQxNDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "potatoes"
+    },
+    {
+      "id": "onions",
+      "description": "Several red onions with dry skins.",
+      "imageUrl": "https://images.unsplash.com/photo-1467019972079-a273e1bc9173?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxvbmlvbnN8ZW58MHx8fHwxNzY3MzY0MTQyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "onions"
+    },
+    {
+      "id": "chillies",
+      "description": "A vibrant bunch of green chillies.",
+      "imageUrl": "https://images.unsplash.com/photo-1655756274432-e3d1804dfbd7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxncmVlbiUyMGNoaWxsaWVzfGVufDB8fHx8MTc2NzQxNjA2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "green chillies"
+    }
+  ]
+}
